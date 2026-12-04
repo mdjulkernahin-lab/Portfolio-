@@ -1,0 +1,30 @@
+{
+  "name": "nahin-co",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nahin.co — portfolio of Julker Nahin, video editor for creators, coaches and brands.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/inter-tight": "^5.1.0",
+    "@fontsource/instrument-serif": "^5.1.0",
+    "@fontsource/jetbrains-mono": "^5.1.0",
+    "lenis": "1.1.13",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "0.160.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": { "node": ">=18.18" }
+}
